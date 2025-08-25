@@ -1,0 +1,8 @@
+streamlit
+yfinance
+pandas
+plotly.graph_objects
+make_subplots
+numpy
+ta
+warnings
